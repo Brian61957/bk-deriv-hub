@@ -1,0 +1,1 @@
+console.log("BK Deriv Hub loaded successfully!");
